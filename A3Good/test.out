@@ -1,0 +1,242 @@
+ExeStack:
+string varf
+varf = test.in
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+Out:
+FileTable:
+---------------------------
+ExeStack:
+string varf
+varf = test.in
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+Out:
+FileTable:
+---------------------------
+ExeStack:
+varf = test.in
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> 
+Out:
+FileTable:
+---------------------------
+ExeStack:
+varf = test.in
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> 
+Out:
+FileTable:
+---------------------------
+ExeStack:
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+---------------------------
+ExeStack:
+OpenRFile(varf)
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+---------------------------
+ExeStack:
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+int varc
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Reading from file varf varc
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 0
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 10
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Print(varc)
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 10
+Out:
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 10
+Out:
+10
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Reading from file varf varc
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 10
+Out:
+10
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 12
+Out:
+10
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Print(varc)
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 12
+Out:
+10
+FileTable:
+test.in
+---------------------------
+ExeStack:
+Closing file varf
+
+SymTable:
+varf --> test.in
+varc --> 12
+Out:
+10
+12
+FileTable:
+test.in
+---------------------------
+ExeStack:
+
+SymTable:
+varf --> test.in
+varc --> 12
+Out:
+10
+12
+FileTable:
+---------------------------
